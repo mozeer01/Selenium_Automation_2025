@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AiSuite" parallel="none">
+    <test name="Ai_Tests">
+        <classes>
+            <class name="Homework_2.Ai_1" />
+            <class name="Homework_2.Ai_2"></class>
+        </classes>
+    </test>
+</suite>
